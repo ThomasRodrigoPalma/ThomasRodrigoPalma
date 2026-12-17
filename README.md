@@ -4,7 +4,7 @@
 
 ### Hey, I'm Rodrigo 👋
 
-I build pricing and trading tools from scratch. I want to understand the maths properly and also make it run. I did my MSc in Financial Modelling & Optimisation at Edinburgh (Distinction), where I wrote an industry dissertation with Hymans Robertson on yield-curve projection. These days most of my evenings go into options market making.
+I build pricing and trading tools from scratch. I want to understand the maths properly and also make it run. I did my MSc in Financial Modelling & Optimization at Edinburgh (Distinction). These days most of my evenings go into options market making.
 
 ### 🔧 What I'm working on
 
