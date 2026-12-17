@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Thomas Rodrigo Palma — Quant, options market making" width="100%"/>
 </p>
 
-### Hey, I'm Rodrigo 👋
+### Hey, I'm Thomas 👋
 
 I build pricing and trading tools from scratch. I want to understand the maths properly and also make it run. I did my MSc in Financial Modelling & Optimization at Edinburgh (Distinction). These days most of my evenings go into options market making.
 
