@@ -21,4 +21,4 @@ I build pricing and trading tools from scratch. I want to understand the maths p
 
 ### 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/thomas-rodrigo-palma/) · [Email](mailto:thomaspalmach@gmail.com)
