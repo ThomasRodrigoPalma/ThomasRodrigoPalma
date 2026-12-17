@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Thomas Rodrigo Palma — Quant, options market making" width="100%"/>
+  <img src="banner-v2.svg" alt="Thomas Rodrigo Palma — Quant, options market making" width="100%"/>
 </p>
 
 ### Hey, I'm Thomas 👋
